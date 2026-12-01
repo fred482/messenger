@@ -303,7 +303,7 @@ function App({ user, supabase, siteSettings, isAdmin, onOpenAdmin, onOpenLocalPr
 
     function revealAfterUpwardGesture() {
       upwardGestures += 1
-      if (upwardGestures >= 2) setShowMomentoSwitch(true)
+      if (upwardGestures >= 1) setShowMomentoSwitch(true)
     }
 
     function handleWheel(event) {
